@@ -1,0 +1,48 @@
+body {
+  background-color: #115ff4; /*SETS BACKGROUND COLOR*/
+  color: white; /*SETS TEXT COLOR*/
+  font-family: Helvetica, Arial, sans-serif; /*SETS FONT STYLE*/
+  text-align: center; /*SETS TEXT ALIGNMENT*/
+}
+
+h1 {
+  font-size: 50px; /*SETS FONT SIZE FOR HEADER*/
+  margin-bottom: 10px /*ADD SPACE BELOW THE BUTTON*/
+}
+
+table {
+  border-collapse: collapse; /*REMOVES SPACE BETWEEN TAVLE BORDERS SO THEY APPPEAR AS A SINGE LINE*/
+  margin: auto; /*CENTERS TABLE HORIZONTALLY WITHIN ITS CONTAINER*/
+}
+
+table, th, td {
+  border: 3px solid white; /*SETS BORDER WIDTH, STYLE & COLOR*/
+  text-align: center; /*SETS TEXT ALIGNMENT*/
+}
+
+th, td {
+  height: 120px; /*SETS HEIGHT FOR HEADER & CELLS.*/
+  width: 190px; /*SETS WIDTH FOR HEADER & CELLS*/
+}
+
+#play-button {
+  display: block; /*MAKES THE BUTTON A BLOCK ELEMENT*/
+  margin: auto; /*CENTERS THE BUTTON*/
+  margin-bottom: 10px; /*ADD SPACE BELOW THE BUTTON*/
+}
+
+#spinner {
+  margin: 20px auto; /*ADD SPACE ABOVE/BELOW AND CENTERS HORITONTALLY*/
+  border: 8px solid white; /*BASE BORDER COLOR FOR SPINNER*/
+  border-top: 8px solid #060ce9; /*TOP BORDER IS BLUE TO CREATE SPINNING EFFECT*/
+  border-radius: 50%; /*MAKE THE ELECT A CIRCLE*/
+  width: 50px; /*SPINNER WIDTH*/
+  height: 50px; /*SPINNER HEIGHT*/
+  animation: spin 1s linear infinite; /*RUNS THE SPIN ANIMATION CONTNOUSLY*/
+  display: none; /*HIDDEN BY DEFAULT UNTIL ACTIVATED*/
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); } /*STARTING POSITION*/
+  100% { transform: rotate(360deg); } /*FULL ROTATION*/
+}
